@@ -1,6 +1,6 @@
 /* 슬랙 보관함 — 진짜 슬랙처럼: 채널 목록 | 채널 | 스레드 */
 .sk-sum { margin: 0 0 12px; color: var(--sk-gray); font-size: 14px; }
-.sk-app { display: grid; grid-template-columns: 230px minmax(0, 1.3fr) minmax(0, 1fr); border: 1px solid var(--sk-line); border-radius: 12px; overflow: hidden; background: #fff; height: calc(100vh - 150px); min-height: 520px; color: #1d1c1d; }
+.sk-app { display: grid; grid-template-columns: 230px minmax(0, 1.3fr) minmax(0, 1fr); border: 0; border-radius: 0; overflow: hidden; background: #fff; height: calc(100vh - 48px); min-height: 520px; color: #1d1c1d; }
 .sk-app:not(.has-t) { grid-template-columns: 230px minmax(0, 1fr) 0; }
 
 /* 왼쪽 채널 목록 */
@@ -70,7 +70,7 @@ mark { background: #fff3a3; padding: 0 1px; }
 .sk-chips a { flex: none; font-size: 13px; padding: 4px 10px; border-radius: 14px; background: #f3f1ec; color: #1d1c1d; text-decoration: none; }
 .sk-chips a.on { background: #3F0E40; color: #fff; font-weight: 700; }
 @media (max-width: 899px) {
-  .sk-app, .sk-app:not(.has-t) { grid-template-columns: 1fr; height: calc(100vh - 130px); }
+  .sk-app, .sk-app:not(.has-t) { grid-template-columns: 1fr; height: calc(100vh - 48px); }
   .sk-side { display: none; }
   .sk-app.has-t .sk-chan { display: none; }
   .sk-app.has-t .sk-thread { display: flex; border-left: 0; }
